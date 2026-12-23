@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+.coverage.*
+htmlcov/
+*.egg-info/
+dist/
+build/
+
+# Local databases
+*.db
+*.sqlite3
+*.db-journal
+
+# Node / frontend
+node_modules/
+coverage/
+*.tsbuildinfo
+.vite/
+npm-debug.log*
+yarn-error.log*
+
+# Personal notes
+next_time.txt
+
+# Source data too big for git (download it, see data/README.md.txt)
+data/Main_Data.csv
+data/Main_State_Data.csv
+
+# Generated data (recreate with data/split_by_year.py)
+data/data_by_year/
+
+# Env / secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# Editors / OS / tools
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+.claude/settings.local.json
